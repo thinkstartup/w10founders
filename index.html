@@ -105,6 +105,16 @@ details summary{list-style:none;cursor:pointer}details summary::-webkit-details-
 .m-li:hover svg{color:#fff}
 .m-li-2{margin-top:auto;display:flex;align-items:center;justify-content:center;gap:8px;width:100%;font:inherit;font-size:13px;font-weight:600;letter-spacing:.01em;color:#2E7D57;background:transparent;border:1.5px solid #2E7D57;border-radius:8px;padding:11px 16px;text-decoration:none;transition:background-color .25s ease,border-color .25s ease  }
 .m-li-2:hover{background:#157535;border-color:#157535;color:#fff}
+/* Funding partners section */
+.fund-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;margin-top:56px}
+.fund-slot{min-height:150px;border-radius:10px;border:1.5px dashed #C7DDD0;background:#F9FBF9;display:flex;align-items:center;justify-content:center;font-size:13px;color:#5B6674;padding:20px;text-align:center}
+.fund-card{background:#fff;border:1.5px solid #D6E3D9;border-top:3px solid #157535;border-radius:10px;min-height:150px;display:flex;align-items:center;justify-content:center;padding:24px;box-shadow:0 18px 40px -30px rgba(1,59,32,.35);transition:transform .4s cubic-bezier(.2,.7,.2,1),box-shadow .4s ease,border-color .4s ease}
+.fund-card:hover{transform:translateY(-6px);border-color:#157535;box-shadow:0 18px 40px -18px rgba(1,59,32,.3)}
+.fund-card img{max-width:100%;max-height:96px;width:auto;height:auto;display:block}
+.fund-amount{font-size:clamp(44px,4.4vw,60px);font-weight:800;letter-spacing:-0.05em;line-height:1;color:#157535}
+@media (max-width:1100px){.fund-grid{grid-template-columns:repeat(3,minmax(0,1fr))}}
+@media (max-width:860px){.fund-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media (max-width:480px){.fund-grid{grid-template-columns:minmax(0,1fr)}}
 #faq details{border:1px solid #DCE5DE}
 #apply .wrap>div{border:1px solid #D6E3D9;box-shadow:0 24px 60px -36px rgba(1,59,32,.45)}
 footer{background:#fff;border-top:1px solid #DFE8E1;padding-top:8px}
@@ -449,6 +459,22 @@ footer{background:#fff;border-top:1px solid #DFE8E1;padding-top:8px}
 </div>
 </div>
 </section>
+
+<section class="sec" style="background: #F4F6F3; border-top: 1px solid #DFE8E1">
+<div class="wrap">
+<h2 class="rv" style="font-size: clamp(34px,4.2vw,58px); line-height: 1.05; max-width: 820px">Our Funding Partners</h2>
+<p class="rv" style="margin-top: 20px; font-size: 18px; line-height: 1.6; color: #4A5F55; max-width: 640px">Get access to funding up to ₹2 Crore from our network of Angels and Funding Partners.</p>
+<div class="fund-grid rv">
+<div class="fund-card">
+<img src="media/zeca capital.jpeg" alt="ZeCa Capital" loading="lazy" decoding="async" onerror="this.remove()">
+</div>
+<div class="fund-slot">New funding partners joining soon</div></div>
+</div>
+</section>
+
+
+
+
 <section id="faq" class="sec" style="border-top: 1px solid #DFE8E1">
 <div class="wrap" style="max-width: 860px">
 <h2 class="rv" style="font-size: clamp(34px,4.2vw,58px); line-height: 1.05; text-align: center">Questions, answered</h2>
